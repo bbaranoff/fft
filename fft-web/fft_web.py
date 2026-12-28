@@ -48,9 +48,9 @@ SRC = {
     # Uplink comes from pont.py (PONT_AIRREC_UL_FIFO): in bridge mode the DSP
     # cfile (/dev/shm/dsp_iq.cfile) has no producer.
     'ms':  {'path': os.environ.get('CFILE_MS',  '/tmp/iq_fft_ms.fifo'),
-            'arfcn': os.environ.get('ARFCN_MS', '514'),  'label': 'MS — montant (iq_fft_ms.fifo)'},
+            'arfcn': os.environ.get('ARFCN_MS', '1'),  'label': 'MS — montant (iq_fft_ms.fifo)'},
     'bts': {'path': os.environ.get('CFILE_BTS', '/tmp/iq_fft.fifo'),
-            'arfcn': os.environ.get('ARFCN_BTS', '514'), 'label': 'BTS — DL relay LIVE (iq_fft.fifo)'},
+            'arfcn': os.environ.get('ARFCN_BTS', '1'), 'label': 'BTS — DL relay LIVE (iq_fft.fifo)'},
 }
 
 # ── Live state per FIFO source: fd O_RDWR|O_NONBLOCK + rolling buffer ────────

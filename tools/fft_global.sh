@@ -21,7 +21,7 @@ export CFILE="$(readlink -f "$CFILE")"
 export RATE="${RATE:-1083333}"      # 4 SPS natif = 26e6/24
 export NSAMP="${NSAMP:-32768}"      # complex samples par fenetre
 export REFRESH="${REFRESH:-0.25}"   # periode de rafraichissement (s)
-export ARFCN="${ARFCN:-514}"        # juste pour le titre
+export ARFCN="${ARFCN:-1}"        # juste pour le titre
 export FORMAT="${FORMAT:-cf32}"     # cf32 | cs8 | cs16
 export DISPLAY="${DISPLAY:-:0}"
 export FFT_SAVE=""

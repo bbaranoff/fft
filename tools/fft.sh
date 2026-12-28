@@ -29,7 +29,7 @@ export CFILE="${CFILE:-/dev/shm/dsp_iq.cfile}"    # entree DSP shunt = MS (le mo
 export RATE="${RATE:-1083333}"      # 4 SPS natif = 26e6/24
 export NSAMP="${NSAMP:-32768}"      # complex samples par fenetre (256 KB) - court = ca gigote
 export REFRESH="${REFRESH:-0.25}"   # periode de rafraichissement (s) - court = fluide
-export ARFCN="${ARFCN:-514}"        # juste pour le titre (DCS1800)
+export ARFCN="${ARFCN:-1}"        # juste pour le titre (DCS1800)
 export DISPLAY="${DISPLAY:-:0}"
 export FFT_SAVE=""
 [ "${1:-}" = "--save" ] && export FFT_SAVE="${2:?--save needs a path}"
